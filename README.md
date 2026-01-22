@@ -5,6 +5,7 @@ test
 
 ## 기술 스택
 
-| JavaScript | TypeScript |  React   |  Node   |
-| :--------: | :--------: | :------: | :-----: |
-|   ![js]    |   ![ts]    | ![react] | ![node] |
+| JavaScript |  Node   |
+| :--------: | :-----: |
+|   ![js]    | ![node] |
+
